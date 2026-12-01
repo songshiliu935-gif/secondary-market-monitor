@@ -1,23 +1,22 @@
 {
-  "as_of": "2026-11-28 03:23 UTC",
-  "updated_at_utc": "2026-11-28 03:23 UTC",
-  "updated_at_local": "2026-11-28 14:23 AEDT",
-  "market_close_date": "2026-11-28",
+  "as_of": "2026-12-01 10:00 UTC",
+  "updated_at_utc": "2026-12-01 10:00 UTC",
+  "updated_at_local": "2026-12-01 21:00 AEDT",
+  "market_close_date": "2026-12-01",
   "regime": "Risk-on",
-  "summary": "Macro and commodities lead the story. Brent crude moved -3.98% and WTI -0.72%, while Gold moved +3.75% and Copper +5.03%; Natural Gas changed +6.79%. The commodity tape therefore points to limited outright commodity repricing, with the next move likely to depend on a catalyst rather than a broad, confirmed commodity shock.\n\nThe oil narrative is being monitored through supply and geopolitics. The closest matched feed items were: Global electricity generation more than doubled from 2000 to 2025. Geopolitical evidence specifically related to Iran, the Strait of Hormuz, OPEC or the Middle East was: No direct Iran, Strait of Hormuz, OPEC or Middle East headline was matched in the monitored feeds. The next confirmation points are EIA inventory data, OPEC+ supply guidance and whether U.S.\u2013Iran or Strait of Hormuz headlines translate into a sustained supply-risk premium. This is the key distinction between a temporary futures move and a durable repricing of physical supply risk.\n\nThat macro backdrop then transmits into indices. U.S. performance was KOSPI +4.34%, Shanghai Composite +3.73%, US Tech +2.31%; Asian indices were Shanghai Composite +3.73%, Hang Seng +2.11%, Nikkei 225 +2.11%, KOSPI +4.34%. The dollar moved +0.33%, VIX -11.16%, the 10Y yield was 4.85 (-1.22% daily), the 2Y yield was 4.61, and the 10Y\u20132Y spread stood at 0.24%. The combination suggests that index moves were being filtered through rates, currency and regional growth sensitivity rather than driven by one uniform global risk signal.\n\nSector transmission was selective: Technology led at +2.80% versus Healthcare at +0.28%. Energy and Materials are the direct commodity beneficiaries, Industrials and Consumer Discretionary reflect growth sensitivity, while Utilities and Real Estate are being repriced through yields and income demand. The working market story is therefore a macro-to-market chain: commodity and geopolitical signals first, rates and FX second, then index and sector rotation. 6 significant statistical moves require review; source links and confidence labels are shown in Event Radar.",
+  "summary": "Macro and commodities lead the story. Brent crude moved -6.92% and WTI +1.02%, while Gold moved +0.34% and Copper +2.65%; Natural Gas changed +1.33%. The commodity tape therefore points to limited outright commodity repricing, with the next move likely to depend on a catalyst rather than a broad, confirmed commodity shock.\n\nThe oil narrative is being monitored through supply and geopolitics. The closest matched feed items were: Oil Hurtles Toward 18% Monthly Loss As Increased Hormuz Transits Trump Iran's Ground Troops Deployment - Ship & Bunker; California is a large and changing fuel market. Geopolitical evidence specifically related to Iran, the Strait of Hormuz, OPEC or the Middle East was: Oil Hurtles Toward 18% Monthly Loss As Increased Hormuz Transits Trump Iran's Ground Troops Deployment - Ship & Bunker The next confirmation points are EIA inventory data, OPEC+ supply guidance and whether U.S.\u2013Iran or Strait of Hormuz headlines translate into a sustained supply-risk premium. This is the key distinction between a temporary futures move and a durable repricing of physical supply risk.\n\nThat macro backdrop then transmits into indices. U.S. performance was US Tech +1.45%, KOSPI +1.21%, US Large Cap +0.65%; Asian indices were Shanghai Composite -0.58%, Hang Seng -0.44%, Nikkei 225 +0.47%, KOSPI +1.21%. The dollar moved -0.19%, VIX -3.19%, the 10Y yield was 4.94 (+1.86% daily), the 2Y yield was 4.69, and the 10Y\u20132Y spread stood at 0.25%. The combination suggests that index moves were being filtered through rates, currency and regional growth sensitivity rather than driven by one uniform global risk signal.\n\nSector transmission was selective: Technology led at +1.06% versus Consumer Staples at -1.59%. Energy and Materials are the direct commodity beneficiaries, Industrials and Consumer Discretionary reflect growth sensitivity, while Utilities and Real Estate are being repriced through yields and income demand. The working market story is therefore a macro-to-market chain: commodity and geopolitical signals first, rates and FX second, then index and sector rotation. 1 significant statistical moves require review; source links and confidence labels are shown in Event Radar.",
   "source": "Yahoo Finance + FRED (DGS2/DGS10) \u00b7 official RSS: Federal Reserve and EIA",
   "assets": [
     {
       "name": "US Large Cap",
       "ticker": "^GSPC",
       "kind": "Index",
-      "close": 7297.4902,
-      "close_display": "7,297.49",
-      "change_pct": 1.6,
-      "z_score": 1.34,
-      "percentile": 88.3,
+      "close": 7344.73,
+      "close_display": "7,344.73",
+      "change_pct": 0.65,
+      "z_score": 0.56,
+      "percentile": 61.7,
       "sparkline": [
-        7747.70996,
         7718.6001,
         7673.52002,
         7636.35986,
@@ -76,9 +75,10 @@
         7237.16992,
         7201.08984,
         7182.77979,
-        7297.49023
+        7297.49023,
+        7344.72998
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "US equities; growth and risk appetite",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "^GSPC",
@@ -91,13 +91,12 @@
       "name": "US Tech",
       "ticker": "^IXIC",
       "kind": "Index",
-      "close": 24129.5,
-      "close_display": "24,129.50",
-      "change_pct": 2.31,
-      "z_score": 1.4,
-      "percentile": 88.3,
+      "close": 24479.2109,
+      "close_display": "24,479.21",
+      "change_pct": 1.45,
+      "z_score": 0.88,
+      "percentile": 75.0,
       "sparkline": [
-        26584.06055,
         26506.99023,
         26421.41016,
         26253.33984,
@@ -156,9 +155,10 @@
         24089.56055,
         23733.53906,
         23585.80078,
-        24129.5
+        24129.5,
+        24479.21094
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Technology, semiconductors and high-duration growth",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "^IXIC",
@@ -171,13 +171,12 @@
       "name": "US Industrials",
       "ticker": "^DJI",
       "kind": "Index",
-      "close": 50774.9414,
-      "close_display": "50,774.94",
-      "change_pct": 1.18,
-      "z_score": 1.16,
-      "percentile": 83.3,
+      "close": 50823.7305,
+      "close_display": "50,823.73",
+      "change_pct": 0.1,
+      "z_score": 0.15,
+      "percentile": 8.3,
       "sparkline": [
-        53686.10938,
         53414.25,
         52786.07031,
         52380.66016,
@@ -236,9 +235,10 @@
         49595.30859,
         50018.69922,
         50182.94922,
-        50774.94141
+        50774.94141,
+        50823.73047
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Industrials, financials and cyclical demand",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "^DJI",
@@ -251,14 +251,12 @@
       "name": "Shanghai Composite",
       "ticker": "000001.SS",
       "kind": "Index",
-      "close": 3606.4871,
-      "close_display": "3,606.49",
-      "change_pct": 3.73,
-      "z_score": 4.85,
-      "percentile": 100.0,
+      "close": 3653.2224,
+      "close_display": "3,653.22",
+      "change_pct": -0.58,
+      "z_score": -0.47,
+      "percentile": 51.7,
       "sparkline": [
-        3952.17896,
-        3986.2981,
         3979.88794,
         3941.38599,
         3942.08789,
@@ -316,9 +314,11 @@
         3548.3689,
         3476.46997,
         3476.88208,
-        3606.48706
+        3606.48706,
+        3674.49194,
+        3653.22241
       ],
-      "signal": "Major",
+      "signal": "Normal",
       "sector_lens": "China domestic growth, property and consumer demand",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "000001.SS",
@@ -331,14 +331,12 @@
       "name": "Hang Seng",
       "ticker": "^HSI",
       "kind": "Index",
-      "close": 22694.7695,
-      "close_display": "22,694.77",
-      "change_pct": 2.11,
-      "z_score": 2.04,
-      "percentile": 95.0,
+      "close": 22800.8906,
+      "close_display": "22,800.89",
+      "change_pct": -0.44,
+      "z_score": -0.25,
+      "percentile": 26.7,
       "sparkline": [
-        25213.31055,
-        25650.86914,
         25413.11914,
         25317.17969,
         25274.96094,
@@ -396,9 +394,11 @@
         22219.65039,
         21966.00977,
         22226.88086,
-        22694.76953
+        22694.76953,
+        22902.42969,
+        22800.89062
       ],
-      "signal": "Significant",
+      "signal": "Normal",
       "sector_lens": "Hong Kong internet, China property and financials",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "^HSI",
@@ -411,14 +411,12 @@
       "name": "Nikkei 225",
       "ticker": "^N225",
       "kind": "Index",
-      "close": 58711.1094,
-      "close_display": "58,711.11",
-      "change_pct": 2.11,
-      "z_score": 1.22,
-      "percentile": 76.7,
+      "close": 60355.8516,
+      "close_display": "60,355.85",
+      "change_pct": 0.47,
+      "z_score": 0.32,
+      "percentile": 20.0,
       "sparkline": [
-        66405.5625,
-        66311.92969,
         66215.34375,
         64325.64062,
         64214.48047,
@@ -476,9 +474,11 @@
         58644.62891,
         57011.62109,
         57499.16016,
-        58711.10938
+        58711.10938,
+        60070.75,
+        60355.85156
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Japanese exporters, banks and domestic cyclicals",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "^N225",
@@ -491,14 +491,12 @@
       "name": "KOSPI",
       "ticker": "^KS11",
       "kind": "Index",
-      "close": 4915.6802,
-      "close_display": "4,915.68",
-      "change_pct": 4.34,
-      "z_score": 1.62,
-      "percentile": 83.3,
+      "close": 5284.5801,
+      "close_display": "5,284.58",
+      "change_pct": 1.21,
+      "z_score": 0.5,
+      "percentile": 30.0,
       "sparkline": [
-        6835.7998,
-        6562.72021,
         6579.47998,
         6687.20996,
         6995.39014,
@@ -556,9 +554,11 @@
         5006.02979,
         4697.50977,
         4711.20996,
-        4915.68018
+        4915.68018,
+        5221.16992,
+        5284.58008
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Korean semiconductors, exporters and cyclicals",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "^KS11",
@@ -571,14 +571,12 @@
       "name": "WTI Crude",
       "ticker": "CL=F",
       "kind": "Commodity",
-      "close": 83.08,
-      "close_display": "83.08",
-      "change_pct": -0.72,
-      "z_score": -0.22,
-      "percentile": 21.7,
+      "close": 83.24,
+      "close_display": "83.24",
+      "change_pct": 1.02,
+      "z_score": 0.4,
+      "percentile": 30.0,
       "sparkline": [
-        91.3,
-        91.48,
         93.03,
         96.05,
         102.48,
@@ -636,7 +634,9 @@
         80.17,
         82.05,
         83.68,
-        83.08
+        83.08,
+        82.4,
+        83.24
       ],
       "signal": "Normal",
       "sector_lens": "Energy producers; airlines, transport and chemicals",
@@ -651,14 +651,12 @@
       "name": "Brent Crude",
       "ticker": "BZ=F",
       "kind": "Commodity",
-      "close": 90.84,
-      "close_display": "90.84",
-      "change_pct": -3.98,
-      "z_score": -1.36,
-      "percentile": 90.0,
+      "close": 89.04,
+      "close_display": "89.04",
+      "change_pct": -6.92,
+      "z_score": -2.36,
+      "percentile": 96.7,
       "sparkline": [
-        95.52,
-        96.28,
         97.92,
         101.21,
         107.63,
@@ -716,9 +714,11 @@
         89.37,
         91.4,
         94.61,
-        90.84
+        95.44,
+        95.66,
+        89.04
       ],
-      "signal": "Watchlist",
+      "signal": "Significant",
       "sector_lens": "Energy producers; airlines, transport and chemicals",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "BZ=F",
@@ -731,14 +731,12 @@
       "name": "Gold",
       "ticker": "GC=F",
       "kind": "Commodity",
-      "close": 3668.5,
-      "close_display": "3,668.50",
-      "change_pct": 3.75,
-      "z_score": 2.65,
-      "percentile": 96.7,
+      "close": 3678.3,
+      "close_display": "3,678.30",
+      "change_pct": 0.34,
+      "z_score": 0.44,
+      "percentile": 18.3,
       "sparkline": [
-        4539.8999,
-        4476.6001,
         4439.0,
         4460.7002,
         4407.2998,
@@ -796,9 +794,11 @@
         3651.3999,
         3561.8999,
         3535.80005,
-        3668.5
+        3639.6001,
+        3665.80005,
+        3678.30005
       ],
-      "signal": "Significant",
+      "signal": "Normal",
       "sector_lens": "Gold miners; real yields, USD and defensive assets",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "GC=F",
@@ -811,14 +811,12 @@
       "name": "Silver",
       "ticker": "SI=F",
       "kind": "Commodity",
-      "close": 43.702,
-      "close_display": "43.70",
-      "change_pct": 9.11,
-      "z_score": 3.65,
-      "percentile": 100.0,
+      "close": 44.315,
+      "close_display": "44.31",
+      "change_pct": 3.26,
+      "z_score": 1.38,
+      "percentile": 76.7,
       "sparkline": [
-        66.973,
-        66.047,
         66.297,
         67.942,
         64.284,
@@ -876,9 +874,11 @@
         43.147,
         40.76,
         40.052,
-        43.702
+        43.167,
+        42.918,
+        44.315
       ],
-      "signal": "Major",
+      "signal": "Watchlist",
       "sector_lens": "Precious metals and industrial demand",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "SI=F",
@@ -891,14 +891,12 @@
       "name": "Copper",
       "ticker": "HG=F",
       "kind": "Commodity",
-      "close": 5.6005,
-      "close_display": "5.60",
-      "change_pct": 5.03,
-      "z_score": 3.14,
-      "percentile": 98.3,
+      "close": 5.6065,
+      "close_display": "5.61",
+      "change_pct": 2.65,
+      "z_score": 1.67,
+      "percentile": 90.0,
       "sparkline": [
-        6.577,
-        6.597,
         6.739,
         6.8035,
         6.467,
@@ -956,9 +954,11 @@
         5.627,
         5.3625,
         5.3325,
-        5.6005
+        5.517,
+        5.462,
+        5.6065
       ],
-      "signal": "Major",
+      "signal": "Watchlist",
       "sector_lens": "Mining, construction, industrials and China demand",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "HG=F",
@@ -971,14 +971,12 @@
       "name": "Natural Gas",
       "ticker": "NG=F",
       "kind": "Commodity",
-      "close": 3.491,
-      "close_display": "3.49",
-      "change_pct": 6.79,
-      "z_score": 1.99,
-      "percentile": 96.7,
+      "close": 3.428,
+      "close_display": "3.43",
+      "change_pct": 1.33,
+      "z_score": 0.3,
+      "percentile": 21.7,
       "sparkline": [
-        2.913,
-        2.975,
         2.916,
         2.822,
         2.834,
@@ -1036,9 +1034,11 @@
         3.184,
         3.323,
         3.269,
-        3.491
+        3.491,
+        3.383,
+        3.428
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Gas producers; utilities, chemicals and energy-intensive users",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "NG=F",
@@ -1051,13 +1051,12 @@
       "name": "AUD/USD",
       "ticker": "AUDUSD=X",
       "kind": "FX",
-      "close": 0.6651,
+      "close": 0.6652,
       "close_display": "0.67",
-      "change_pct": 0.22,
-      "z_score": 0.84,
-      "percentile": 43.3,
+      "change_pct": 0.07,
+      "z_score": 0.48,
+      "percentile": 15.0,
       "sparkline": [
-        0.72209,
         0.72204,
         0.72209,
         0.7156,
@@ -1116,7 +1115,8 @@
         0.6634,
         0.66279,
         0.6636,
-        0.66507
+        0.66477,
+        0.66525
       ],
       "signal": "Normal",
       "sector_lens": "Australian exporters, commodities and domestic risk appetite",
@@ -1131,13 +1131,12 @@
       "name": "US 2Y Treasury Yield",
       "ticker": "FRED:DGS2",
       "kind": "Yield",
-      "close": 4.61,
-      "close_display": "4.61",
-      "change_pct": -0.43,
-      "z_score": -0.43,
-      "percentile": 30.0,
+      "close": 4.69,
+      "close_display": "4.69",
+      "change_pct": 1.74,
+      "z_score": 1.2,
+      "percentile": 83.3,
       "sparkline": [
-        4.34,
         4.39,
         4.39,
         4.34,
@@ -1196,9 +1195,10 @@
         4.63,
         4.63,
         4.63,
-        4.61
+        4.61,
+        4.69
       ],
-      "signal": "Normal",
+      "signal": "Watchlist",
       "sector_lens": "Fed expectations, front-end rates and financial conditions",
       "source_name": "FRED / Federal Reserve Bank of St. Louis",
       "source_symbol": "DGS2",
@@ -1211,13 +1211,12 @@
       "name": "US 10Y Treasury Yield",
       "ticker": "FRED:DGS10",
       "kind": "Yield",
-      "close": 4.85,
-      "close_display": "4.85",
-      "change_pct": -1.22,
-      "z_score": -1.17,
-      "percentile": 76.7,
+      "close": 4.94,
+      "close_display": "4.94",
+      "change_pct": 1.86,
+      "z_score": 1.61,
+      "percentile": 90.0,
       "sparkline": [
-        4.75,
         4.79,
         4.79,
         4.77,
@@ -1276,7 +1275,8 @@
         4.92,
         4.92,
         4.91,
-        4.85
+        4.85,
+        4.94
       ],
       "signal": "Watchlist",
       "sector_lens": "Long-term rates, duration assets, mortgages and banks",
@@ -1291,14 +1291,12 @@
       "name": "VIX",
       "ticker": "^VIX",
       "kind": "Risk",
-      "close": 23.81,
-      "close_display": "23.81",
-      "change_pct": -11.16,
-      "z_score": -1.0,
-      "percentile": 80.0,
+      "close": 21.26,
+      "close_display": "21.26",
+      "change_pct": -3.19,
+      "z_score": -0.34,
+      "percentile": 30.0,
       "sparkline": [
-        15.3,
-        15.72,
         16.46,
         17.84,
         15.84,
@@ -1356,7 +1354,9 @@
         26.36,
         28.29,
         26.8,
-        23.81
+        23.81,
+        21.96,
+        21.26
       ],
       "signal": "Normal",
       "sector_lens": "Equity volatility and risk appetite",
@@ -1371,14 +1371,12 @@
       "name": "US Dollar Index",
       "ticker": "DX-Y.NYB",
       "kind": "FX",
-      "close": 104.014,
-      "close_display": "104.01",
-      "change_pct": 0.33,
-      "z_score": 0.84,
-      "percentile": 66.7,
+      "close": 104.195,
+      "close_display": "104.19",
+      "change_pct": -0.19,
+      "z_score": -0.89,
+      "percentile": 45.0,
       "sparkline": [
-        99.0,
-        99.16,
         98.84,
         98.77,
         99.09,
@@ -1436,7 +1434,9 @@
         104.32,
         103.81,
         103.67,
-        104.014
+        104.01,
+        104.39,
+        104.195
       ],
       "signal": "Normal",
       "sector_lens": "Global dollar liquidity and emerging-market conditions",
@@ -1451,13 +1451,12 @@
       "name": "Technology",
       "ticker": "XLK",
       "kind": "Sector",
-      "close": 160.15,
-      "close_display": "160.15",
-      "change_pct": 2.8,
-      "z_score": 1.23,
-      "percentile": 80.0,
+      "close": 161.85,
+      "close_display": "161.85",
+      "change_pct": 1.06,
+      "z_score": 0.5,
+      "percentile": 48.3,
       "sparkline": [
-        185.97,
         187.28,
         187.87,
         187.87,
@@ -1516,9 +1515,10 @@
         162.38,
         157.09,
         155.78999,
-        160.14999
+        160.14999,
+        161.85001
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Growth, semiconductors and high-duration equities",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "XLK",
@@ -1531,13 +1531,12 @@
       "name": "Financials",
       "ticker": "XLF",
       "kind": "Sector",
-      "close": 57.16,
-      "close_display": "57.16",
-      "change_pct": 1.15,
-      "z_score": 1.03,
-      "percentile": 71.7,
+      "close": 56.87,
+      "close_display": "56.87",
+      "change_pct": -0.51,
+      "z_score": -0.44,
+      "percentile": 31.7,
       "sparkline": [
-        58.56,
         58.1,
         57.3,
         57.06,
@@ -1596,9 +1595,10 @@
         55.65,
         56.11,
         56.51,
-        57.16
+        57.16,
+        56.87
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Banks, brokers and insurers",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "XLF",
@@ -1611,13 +1611,12 @@
       "name": "Energy",
       "ticker": "XLE",
       "kind": "Sector",
-      "close": 61.67,
-      "close_display": "61.67",
-      "change_pct": 1.26,
-      "z_score": 0.85,
-      "percentile": 68.3,
+      "close": 62.22,
+      "close_display": "62.22",
+      "change_pct": 0.89,
+      "z_score": 0.61,
+      "percentile": 50.0,
       "sparkline": [
-        64.62,
         64.06,
         64.77,
         65.31,
@@ -1676,7 +1675,8 @@
         59.87,
         60.45,
         60.9,
-        61.67
+        61.67,
+        62.22
       ],
       "signal": "Normal",
       "sector_lens": "Oil and gas producers",
@@ -1691,13 +1691,12 @@
       "name": "Industrials",
       "ticker": "XLI",
       "kind": "Sector",
-      "close": 165.56,
-      "close_display": "165.56",
-      "change_pct": 1.6,
-      "z_score": 1.29,
-      "percentile": 86.7,
+      "close": 166.95,
+      "close_display": "166.95",
+      "change_pct": 0.84,
+      "z_score": 0.68,
+      "percentile": 51.7,
       "sparkline": [
-        174.56,
         175.27,
         174.42,
         171.78999,
@@ -1756,9 +1755,10 @@
         162.47,
         161.61,
         162.95,
-        165.56
+        165.56,
+        166.95
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Cyclicals, capital goods and transport",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "XLI",
@@ -1771,13 +1771,12 @@
       "name": "Materials",
       "ticker": "XLB",
       "kind": "Sector",
-      "close": 52.15,
-      "close_display": "52.15",
-      "change_pct": 1.84,
-      "z_score": 1.53,
-      "percentile": 86.7,
+      "close": 51.84,
+      "close_display": "51.84",
+      "change_pct": -0.59,
+      "z_score": -0.47,
+      "percentile": 38.3,
       "sparkline": [
-        52.62,
         52.44,
         51.94,
         51.39,
@@ -1836,9 +1835,10 @@
         49.9,
         50.17,
         51.21,
-        52.15
+        52.15,
+        51.84
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Mining, chemicals and raw materials",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "XLB",
@@ -1851,13 +1851,12 @@
       "name": "Healthcare",
       "ticker": "XLV",
       "kind": "Sector",
-      "close": 184.2,
-      "close_display": "184.20",
-      "change_pct": 0.28,
-      "z_score": 0.13,
-      "percentile": 23.3,
+      "close": 183.3,
+      "close_display": "183.30",
+      "change_pct": -0.49,
+      "z_score": -0.49,
+      "percentile": 40.0,
       "sparkline": [
-        173.25999,
         171.45,
         167.13,
         166.58,
@@ -1916,7 +1915,8 @@
         179.42,
         184.72,
         183.67999,
-        184.2
+        184.2,
+        183.3
       ],
       "signal": "Normal",
       "sector_lens": "Defensive growth and healthcare services",
@@ -1931,13 +1931,12 @@
       "name": "Utilities",
       "ticker": "XLU",
       "kind": "Sector",
-      "close": 43.73,
-      "close_display": "43.73",
-      "change_pct": 0.28,
-      "z_score": 0.23,
-      "percentile": 20.0,
+      "close": 43.56,
+      "close_display": "43.56",
+      "change_pct": -0.39,
+      "z_score": -0.44,
+      "percentile": 33.3,
       "sparkline": [
-        43.03,
         43.08,
         43.45,
         42.94,
@@ -1996,7 +1995,8 @@
         43.32,
         43.4,
         43.61,
-        43.73
+        43.73,
+        43.56
       ],
       "signal": "Normal",
       "sector_lens": "Defensive income and rate sensitivity",
@@ -2011,13 +2011,12 @@
       "name": "Real Estate",
       "ticker": "XLRE",
       "kind": "Sector",
-      "close": 44.14,
-      "close_display": "44.14",
-      "change_pct": 0.64,
-      "z_score": 0.63,
-      "percentile": 41.7,
+      "close": 43.69,
+      "close_display": "43.69",
+      "change_pct": -1.02,
+      "z_score": -1.02,
+      "percentile": 66.7,
       "sparkline": [
-        44.25,
         43.93,
         43.9,
         43.41,
@@ -2076,9 +2075,10 @@
         42.9,
         43.46,
         43.86,
-        44.14
+        44.14,
+        43.69
       ],
-      "signal": "Normal",
+      "signal": "Watchlist",
       "sector_lens": "Property and long-duration income assets",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "XLRE",
@@ -2091,13 +2091,12 @@
       "name": "Consumer Discretionary",
       "ticker": "XLY",
       "kind": "Sector",
-      "close": 119.97,
-      "close_display": "119.97",
-      "change_pct": 2.11,
-      "z_score": 1.42,
-      "percentile": 88.3,
+      "close": 120.29,
+      "close_display": "120.29",
+      "change_pct": 0.27,
+      "z_score": 0.12,
+      "percentile": 20.0,
       "sparkline": [
-        116.46,
         114.91,
         113.99,
         112.46,
@@ -2156,9 +2155,10 @@
         116.93,
         117.72,
         117.49,
-        119.97
+        119.97,
+        120.29
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Household demand and growth sensitivity",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "XLY",
@@ -2171,13 +2171,12 @@
       "name": "Consumer Staples",
       "ticker": "XLP",
       "kind": "Sector",
-      "close": 92.68,
-      "close_display": "92.68",
-      "change_pct": 0.41,
-      "z_score": 0.24,
-      "percentile": 30.0,
+      "close": 91.21,
+      "close_display": "91.21",
+      "change_pct": -1.59,
+      "z_score": -1.52,
+      "percentile": 88.3,
       "sparkline": [
-        85.26,
         84.58,
         84.02,
         83.05,
@@ -2236,9 +2235,10 @@
         90.38,
         91.88,
         92.3,
-        92.68
+        92.68,
+        91.21
       ],
-      "signal": "Normal",
+      "signal": "Watchlist",
       "sector_lens": "Defensive consumption",
       "source_name": "Yahoo Finance chart endpoint",
       "source_symbol": "XLP",
@@ -2251,13 +2251,12 @@
       "name": "CNY/USD",
       "ticker": "Derived",
       "kind": "FX",
-      "close": 0.150491,
-      "close_display": "0.1505",
-      "change_pct": 0.29,
-      "z_score": 3.03,
-      "percentile": 98.3,
+      "close": 0.150128,
+      "close_display": "0.1501",
+      "change_pct": 0.05,
+      "z_score": 0.37,
+      "percentile": 70.0,
       "sparkline": [
-        0.149014,
         0.14902,
         0.14902,
         0.149118,
@@ -2316,9 +2315,10 @@
         0.15006,
         0.15006,
         0.15006,
-        0.150491
+        0.15006,
+        0.150128
       ],
-      "signal": "Major",
+      "signal": "Normal",
       "sector_lens": "China-US trade, PBOC policy and dollar direction",
       "source_name": "Derived from Yahoo Finance CNY=X (inverted USD/CNY)",
       "source_symbol": "CNY/USD",
@@ -2331,13 +2331,12 @@
       "name": "CNY/AUD",
       "ticker": "Derived",
       "kind": "FX",
-      "close": 0.226279,
-      "close_display": "0.2263",
-      "change_pct": 0.07,
-      "z_score": -0.2,
-      "percentile": 16.7,
+      "close": 0.225672,
+      "close_display": "0.2257",
+      "change_pct": -0.03,
+      "z_score": -0.41,
+      "percentile": 5.0,
       "sparkline": [
-        0.206364,
         0.206388,
         0.206373,
         0.208382,
@@ -2396,7 +2395,8 @@
         0.226199,
         0.226407,
         0.226131,
-        0.226279
+        0.225732,
+        0.225672
       ],
       "signal": "Normal",
       "sector_lens": "China demand, commodity prices and Australian dollar direction",
@@ -2412,13 +2412,12 @@
       "name": "10Y\u20132Y Yield Spread",
       "ticker": "Derived",
       "kind": "Yield",
-      "close": 0.24,
-      "close_display": "0.24%",
-      "change_pct": -14.29,
-      "z_score": -1.3,
-      "percentile": 80.0,
+      "close": 0.25,
+      "close_display": "0.25%",
+      "change_pct": 4.17,
+      "z_score": 0.41,
+      "percentile": 38.3,
       "sparkline": [
-        0.41,
         0.4,
         0.4,
         0.43,
@@ -2477,9 +2476,10 @@
         0.29,
         0.29,
         0.28,
-        0.24
+        0.24,
+        0.25
       ],
-      "signal": "Watchlist",
+      "signal": "Normal",
       "sector_lens": "Yield-curve slope; growth expectations, banks and recession risk",
       "source_name": "Derived from FRED DGS10 minus DGS2",
       "source_symbol": "DGS10-DGS2",
@@ -2492,327 +2492,83 @@
   ],
   "events": [
     {
-      "asset": "Silver",
-      "change_pct": 9.11,
-      "level": "Major",
+      "asset": "Brent Crude",
+      "change_pct": -6.92,
+      "level": "Significant",
       "confidence": "Likely",
-      "drivers": "Up 9.11% move, an unusually large move relative to the 60-day baseline (unusual-move score 3.65). Silver moved +9.11% alongside US Dollar Index +0.33%, US 10Y Treasury Yield -1.22% and VIX -11.16%; the combination helps distinguish safe-haven demand from a pure real-yield or dollar move. Related official-source items: The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance; Markets Bet on Fed, ECB and BOE Rate Hikes Over the Next 12 Months as High Rates Could Last Until 2031 - KuCoin; Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle - Dividend.com",
+      "drivers": "Down 6.92% move, an unusually large move relative to the 60-day baseline (unusual-move score 2.36). Brent Crude moved -6.92% versus WTI Crude +1.02%, Brent Crude -6.92% and Energy +0.89%; the relative move indicates whether the session was broad energy strength or concentrated in one contract. Related official-source items: Oil Hurtles Toward 18% Monthly Loss As Increased Hormuz Transits Trump Iran's Ground Troops Deployment - Ship & Bunker; California is a large and changing fuel market",
+      "sectors": "Energy producers; airlines, transport and chemicals",
+      "evidence": [
+        {
+          "source": "Google News \u2014 Oil, Iran and Hormuz",
+          "feed_url": "https://news.google.com/rss/search?q=oil+Iran+Hormuz+OPEC&hl=en-US&gl=US&ceid=US:en",
+          "title": "Oil Hurtles Toward 18% Monthly Loss As Increased Hormuz Transits Trump Iran's Ground Troops Deployment - Ship & Bunker",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV2J1cGhmekRyak9zZGlJQVBLZ0JORWx3czRZM3dVME1fYmF3bHVQd0RfTTBHd0tBWVVKbjRwakt5aXNUU2FyejdwVmZsYVFVdUp3NXhSeEdEa3MtUVEzQS1UQTZwNGhaaEkyTEhvZ2ppd0NTTnNTMDJXbm83ZHZrazZwZGZadmtSTnQ0WFpaTmphTmlIMDVobWw5ZFdSQkdXc2xuQ2FsbUxUam5IRXZFZzIxOFFlcE1ZUkRmNUZPbUxSRGppQ2djenRWYjZWOEQ3OXRTMGVsalZETGph?oc=5",
+          "published": "2026-11-30T18:41:59+00:00"
+        },
+        {
+          "source": "EIA \u2014 Today in Energy",
+          "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "title": "California is a large and changing fuel market",
+          "link": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+          "published": "2026-11-30T14:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "asset": "Silver",
+      "change_pct": 3.26,
+      "level": "Watchlist",
+      "confidence": "Likely",
+      "drivers": "Up 3.26% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.38). Silver moved +3.26% alongside US Dollar Index -0.19%, US 10Y Treasury Yield +1.86% and VIX -3.19%; the combination helps distinguish safe-haven demand from a pure real-yield or dollar move. Related official-source items: Federal Reserve sends strong signal to stock market investors - TheStreet; Asian tech stocks rise, dollar firms ahead of Fed meeting - Profit by Pakistan Today; Silver Price Forecast: XAG/USD jumps to near $43.90 despite further recovery in US Treasury Yields - FXStreet",
       "sectors": "Precious metals and industrial demand",
       "evidence": [
         {
           "source": "Google News \u2014 Rates and Macro",
           "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ?oc=5",
-          "published": "2026-11-28T02:37:00+00:00"
+          "title": "Federal Reserve sends strong signal to stock market investors - TheStreet",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdUVtdUxhTWFUaTJiOE1MNWZEb3ZEVl9CclZIbEpsVDZFSE5sNnNIWHQtaDhKdkNXVy1KNDRrb21yYlp5LTlUdVZ5NHJOVDU2MklXV1hsTGhGTmx4TWxZTV9wT1VuUUVKZVVfcGlXdmk1M2IwUmc1SWRFUG9Ic0FyeXRRRm94OXpxVEk3ckZMaDFCTTJYb2c?oc=5",
+          "published": "2026-11-30T15:38:26+00:00"
         },
         {
           "source": "Google News \u2014 Rates and Macro",
           "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "Markets Bet on Fed, ECB and BOE Rate Hikes Over the Next 12 Months as High Rates Could Last Until 2031 - KuCoin",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JRW9xWjV0c25Kdm5LTGVJNzVFX1pMbHVlQkdNaXlFbnVzLVVXTlhLeGxrNWJXbmNpVWFXMExyM0JWVUxPYWNodG1qazE4M3JlMEFseE1zbjdTR2NCR04wbmZTaEtJRU50NEJaX29Ldk8?oc=5",
-          "published": "2026-11-28T00:14:37+00:00"
+          "title": "Asian tech stocks rise, dollar firms ahead of Fed meeting - Profit by Pakistan Today",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0tTZi1VYkNjcW9hdmk5NEViVHROMEpqcWZzY1h6Zm83RlVReE1lUDliUkpJZWJMa3lvSjNKQmxZTEcyVmh3ZTBib2h4T3B5a2Q2eTlfeDJ4RXRPQXZkdWRlN28zQkQ4NE5kRzVGY2p2dFBDUDZXZXNINUxGSk5YRFNENWdhVGoxRGNTU2FqejdGZ1VZb0dFb2VyVlU5X0FYekF6UllBZUZKWjBKcWlEOE5rQmpVUENqaE9iaWRPMHJwOXh6YmhXRUdxUQ?oc=5",
+          "published": "2026-12-01T09:08:36+00:00"
         },
         {
           "source": "Google News \u2014 Rates and Macro",
           "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle - Dividend.com",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0t1Vl9qTmp4cW5NQUVLUDhpd1hjd0JKNGk1SzFNR09oQm83V1VaVlBuRmNKMTFHbGl4YURlT2p0YjZDam91Ui1qc2pOOUpSSE9jU3VfVXFtM2xFUXJ2bmFLZ2ZFZ214cVMtUnp0SXVBX0J0WkVxbE9LQVdqWktYaGJMYXE0WE8wSXhGaGVUY2RJbXViUUV0bA?oc=5",
-          "published": "2026-11-27T22:02:38+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "Natural Gas",
-      "change_pct": 6.79,
-      "level": "Watchlist",
-      "confidence": "Hypothesis",
-      "drivers": "Up 6.79% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.99). Natural Gas moved +6.79% versus WTI Crude -0.72%, Brent Crude -3.98% and Energy +1.26%; the relative move indicates whether the session was broad energy strength or concentrated in one contract. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Gas producers; utilities, chemicals and energy-intensive users",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about Natural Gas",
-          "link": "https://news.google.com/search?q=Natural%20Gas%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
+          "title": "Silver Price Forecast: XAG/USD jumps to near $43.90 despite further recovery in US Treasury Yields - FXStreet",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQmc1RzdQeko1RUNFWExHY2ltRS1hTE00YzNnWVFKbFVBMkwzUklJczAtaGI0THZCZUk5aHlwMnk0TFNpODZhNG9wSjdWQTBYTlBDVzBWaVBNZEVCazdsYUZ6X04xakZzWjFBZ0k0cmR3YndPS3ZoSmZDMUYtQnNOVEgxRWh4MnlkYmlHcFRiOGVleEpCSGpzanhBeTFmdzRRT1NyMW1BR0M3aXY0aTFBcmk5RkRDUFVKSVlpS0JWV1ptVFNoclh4Nk9tTzlLZTFlM1NNZA?oc=5",
+          "published": "2026-12-01T07:30:04+00:00"
         }
       ]
     },
     {
       "asset": "Copper",
-      "change_pct": 5.03,
-      "level": "Major",
-      "confidence": "Hypothesis",
-      "drivers": "Up 5.03% move, an unusually large move relative to the 60-day baseline (unusual-move score 3.14). Copper moved +5.03% while Shanghai Composite +3.73%, Hang Seng +2.11% and Materials +1.84%; this provides a direct read on China-sensitive industrial demand versus a broad materials move. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
+      "change_pct": 2.65,
+      "level": "Watchlist",
+      "confidence": "Likely",
+      "drivers": "Up 2.65% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.67). Copper moved +2.65% while Shanghai Composite -0.58%, Hang Seng -0.44% and Materials -0.59%; this provides a direct read on China-sensitive industrial demand versus a broad materials move. Related official-source items: Copper rallies as Beijing moves to restore investor confidence - Proactive Investors Australia",
       "sectors": "Mining, construction, industrials and China demand",
       "evidence": [
         {
-          "source": "News search",
-          "title": "Search latest news about Copper",
-          "link": "https://news.google.com/search?q=Copper%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "asset": "KOSPI",
-      "change_pct": 4.34,
-      "level": "Watchlist",
-      "confidence": "Hypothesis",
-      "drivers": "Up 4.34% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.62). KOSPI moved +4.34% relative to US Large Cap +1.60%, US Dollar Index +0.33% and Copper +5.03%; the divergence points to regional rather than purely global risk drivers. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Korean semiconductors, exporters and cyclicals",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about KOSPI",
-          "link": "https://news.google.com/search?q=KOSPI%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "asset": "Brent Crude",
-      "change_pct": -3.98,
-      "level": "Watchlist",
-      "confidence": "Likely",
-      "drivers": "Down 3.98% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.36). Brent Crude moved -3.98% versus WTI Crude -0.72%, Brent Crude -3.98% and Energy +1.26%; the relative move indicates whether the session was broad energy strength or concentrated in one contract. Related official-source items: Global electricity generation more than doubled from 2000 to 2025",
-      "sectors": "Energy producers; airlines, transport and chemicals",
-      "evidence": [
-        {
-          "source": "EIA \u2014 Today in Energy",
-          "feed_url": "https://www.eia.gov/rss/todayinenergy.xml",
-          "title": "Global electricity generation more than doubled from 2000 to 2025",
-          "link": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-          "published": "2026-11-27T14:00:00+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "Gold",
-      "change_pct": 3.75,
-      "level": "Significant",
-      "confidence": "Likely",
-      "drivers": "Up 3.75% move, an unusually large move relative to the 60-day baseline (unusual-move score 2.65). Gold moved +3.75% alongside US Dollar Index +0.33%, US 10Y Treasury Yield -1.22% and VIX -11.16%; the combination helps distinguish safe-haven demand from a pure real-yield or dollar move. Related official-source items: The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance; High Inflation Puts Fed\u2019s Credibility On the Line - Bloomberg.com; The Fed's Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It's Bad News for Wall Street - 24/7 Wall St.",
-      "sectors": "Gold miners; real yields, USD and defensive assets",
-      "evidence": [
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ?oc=5",
-          "published": "2026-11-28T02:37:00+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "High Inflation Puts Fed\u2019s Credibility On the Line - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd2h6dk0xd0JHNWIwS3FxcXRDV1VNc3VTRUdFT0NtaFFiUFNwVkt0bzZONVFyMUxaRmtwSEpzZzU3NEhqQXI5dG5pM2lDdGFlSXhqUHg1b1J1bDVLMGNBekg2U2ludnNGOUpPRzRTanBMdHF2UkNmWXdPRDlxVG9nbV9qUERpZlNOR29oNlZ6Zm8yQy1nMTVqUmNtV0s0N1dJSTlHZkx3?oc=5",
-          "published": "2026-11-27T11:00:10+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Fed's Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It's Bad News for Wall Street - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0lvX2ZOZnAzRjRPeGV2QTlSMFpUaFpReF80Y0pESHMxM01hWjM3WG56dDMwQXNpb0dfeXVMeWJfVGc5QmIyVkE5X3hfV2diRjZNa1NNMVJ0ZGR3RHdYVURHMk5MZElsM0xaNHlSMFBfQWlwY2JfemMwNmFWR01vbXJ2TmU2d2h2VmNGSmNWNmtjM0txYUt6aDNjb0VXaURlX1V2SzNSSzJ5Mi1Fbk5CVVFHS0hCUkdpNjVONzJKazdhQXpsTVhFUTFVT3NaM3VaOFItcktaQzloSWk3c2NaNzVB?oc=5",
-          "published": "2026-11-27T09:24:00+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "Shanghai Composite",
-      "change_pct": 3.73,
-      "level": "Major",
-      "confidence": "Hypothesis",
-      "drivers": "Up 3.73% move, an unusually large move relative to the 60-day baseline (unusual-move score 4.85). Shanghai Composite moved +3.73% relative to US Large Cap +1.60%, US Dollar Index +0.33% and Copper +5.03%; the divergence points to regional rather than purely global risk drivers. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "China domestic growth, property and consumer demand",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about Shanghai Composite",
-          "link": "https://news.google.com/search?q=Shanghai%20Composite%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "asset": "Technology",
-      "change_pct": 2.8,
-      "level": "Watchlist",
-      "confidence": "Hypothesis",
-      "drivers": "Up 2.80% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.23). Technology moved +2.80%, +1.20 percentage points versus the S&P 500 proxy, while US 10Y Treasury Yield -1.22% and VIX -11.16% set the broader risk backdrop. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Growth, semiconductors and high-duration equities",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about Technology",
-          "link": "https://news.google.com/search?q=Technology%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "asset": "US Tech",
-      "change_pct": 2.31,
-      "level": "Watchlist",
-      "confidence": "Likely",
-      "drivers": "Up 2.31% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.40). US Tech moved +2.31% over the 60-day baseline; the nearest cross-asset checks are US Large Cap +1.60%, US Dollar Index +0.33% and US 10Y Treasury Yield -1.22%. Related official-source items: Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation - investingLive; The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance; US stocks rally sharply as AI shares rebound, but Fed rate hike clouds outlook - The Financial Express",
-      "sectors": "Technology, semiconductors and high-duration growth",
-      "evidence": [
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "Warsh's 2018 dilemma returns as an AI stock rout meets a Fed bent on taming inflation - investingLive",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPY09laG1mUWszalBJSzg5UWJLX09IcGtzZGk5cmg1NHNjaG45alBBd01ta2p1dzFSMkZhcjNfM3ZSUnZGbzBzemRkUVVWY0N5dktqbU9RQ1lRbGEtaHdNckE3am4tcmh1RHE4S1NwS2tEM05mVWpub0JFTEQtLTJoWlBHOGJCV2tfQ015d1JjSDU3ZEZVUHFpV2tzNmxXdDhhalB1akROVFJrMkNpVHlJLUZqS2RpQmZmYkVrYUIyNTNERnlt?oc=5",
-          "published": "2026-11-27T04:18:37+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ?oc=5",
-          "published": "2026-11-28T02:37:00+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "US stocks rally sharply as AI shares rebound, but Fed rate hike clouds outlook - The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORmpUU2UyOUlhdXB3Wkd4UmY0d291SXY5STVDaWdqc3N1TzRJNkxvczlNVC1WcTVsdVVROEhYR2ZoQmdBbHMzWHBXR000djI2bjUxU3A2cE1yUGlZMFBIejRxVGZLNExjQ1NhNTU0eWNpSEg2aW0xMk0tLU5YLWZvR2ZkX2QwUGlPcmg4SmlwYXE3RC1LbXJCbVZuU0tlT2kzN0NxdlRia2tvaElpUGozUm9qYUliSFZ6RXl6UGR1MXRRNGRHSDd4WVVaWGhZYWdlRjlvOTh6MnTSAd8BQVVfeXFMUHdBNE1jdTIyMlA1cUF3dXVMZlhSaVItR3ozVFpFc0ZMQjNDbHFkT3dNM1pTU1lRbFZpTDJzRnNLck94YzZsdTA0XzRYakNpdUZzUnUzMTFzTFJ4aUtJY0l2emo2amZPblE0bnNUMjlCSmZjZVJqZjVGdEt4cnJBMzlCNEdEV21JcGZoM2xrdloyUjFJSVc4c2haZ2w1Y3hOd0lmdXp1ai1jZWdsU1RoUTBlQ3VPUUx0QVNETFd5bXRMRlhjR2VzdXcxcUFoWWM3OVRYeFdQSllhTVRXYVRWaw?oc=5",
-          "published": "2026-11-27T14:59:38+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "Hang Seng",
-      "change_pct": 2.11,
-      "level": "Significant",
-      "confidence": "Hypothesis",
-      "drivers": "Up 2.11% move, an unusually large move relative to the 60-day baseline (unusual-move score 2.04). Hang Seng moved +2.11% relative to US Large Cap +1.60%, US Dollar Index +0.33% and Copper +5.03%; the divergence points to regional rather than purely global risk drivers. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Hong Kong internet, China property and financials",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about Hang Seng",
-          "link": "https://news.google.com/search?q=Hang%20Seng%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "asset": "Nikkei 225",
-      "change_pct": 2.11,
-      "level": "Watchlist",
-      "confidence": "Likely",
-      "drivers": "Up 2.11% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.22). Nikkei 225 moved +2.11% relative to US Large Cap +1.60%, US Dollar Index +0.33% and Copper +5.03%; the divergence points to regional rather than purely global risk drivers. Related official-source items: Japanese Yen slips as calmer equity markets lifts US Treasury yields - FXStreet; High Inflation Puts Fed\u2019s Credibility On the Line - Bloomberg.com; The Fed's Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It's Bad News for Wall Street - 24/7 Wall St.",
-      "sectors": "Japanese exporters, banks and domestic cyclicals",
-      "evidence": [
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "Japanese Yen slips as calmer equity markets lifts US Treasury yields - FXStreet",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMDVNcmozVWlWSUMxZERYWVNJTklrNGlQRVRpNndFMzlHWlRzM3phZlNSQTV1M2RnanRsdU04SDhYVnZfTy12QkFEVW1aSTZpYzd2NkVrVkYzX3FWYUNaa3FJREFLY3hDZ2gyb0ZsMGdXamg1a214Q1VUaUNMTUFzRmdRMThmSnMzV20zb1lGOGhzaXJHSjB1dzBUemxhMFBIQVpLTk5sVG1PM29qdURDNA?oc=5",
-          "published": "2026-11-27T15:39:48+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "High Inflation Puts Fed\u2019s Credibility On the Line - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd2h6dk0xd0JHNWIwS3FxcXRDV1VNc3VTRUdFT0NtaFFiUFNwVkt0bzZONVFyMUxaRmtwSEpzZzU3NEhqQXI5dG5pM2lDdGFlSXhqUHg1b1J1bDVLMGNBekg2U2ludnNGOUpPRzRTanBMdHF2UkNmWXdPRDlxVG9nbV9qUERpZlNOR29oNlZ6Zm8yQy1nMTVqUmNtV0s0N1dJSTlHZkx3?oc=5",
-          "published": "2026-11-27T11:00:10+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Fed's Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It's Bad News for Wall Street - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0lvX2ZOZnAzRjRPeGV2QTlSMFpUaFpReF80Y0pESHMxM01hWjM3WG56dDMwQXNpb0dfeXVMeWJfVGc5QmIyVkE5X3hfV2diRjZNa1NNMVJ0ZGR3RHdYVURHMk5MZElsM0xaNHlSMFBfQWlwY2JfemMwNmFWR01vbXJ2TmU2d2h2VmNGSmNWNmtjM0txYUt6aDNjb0VXaURlX1V2SzNSSzJ5Mi1Fbk5CVVFHS0hCUkdpNjVONzJKazdhQXpsTVhFUTFVT3NaM3VaOFItcktaQzloSWk3c2NaNzVB?oc=5",
-          "published": "2026-11-27T09:24:00+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "Consumer Discretionary",
-      "change_pct": 2.11,
-      "level": "Watchlist",
-      "confidence": "Hypothesis",
-      "drivers": "Up 2.11% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.42). Consumer Discretionary moved +2.11%, +0.51 percentage points versus the S&P 500 proxy, while US 10Y Treasury Yield -1.22% and VIX -11.16% set the broader risk backdrop. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Household demand and growth sensitivity",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about Consumer Discretionary",
-          "link": "https://news.google.com/search?q=Consumer%20Discretionary%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "asset": "Materials",
-      "change_pct": 1.84,
-      "level": "Watchlist",
-      "confidence": "Hypothesis",
-      "drivers": "Up 1.84% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.53). Materials moved +1.84% while Shanghai Composite +3.73%, Hang Seng +2.11% and Materials +1.84%; this provides a direct read on China-sensitive industrial demand versus a broad materials move. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Mining, chemicals and raw materials",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about Materials",
-          "link": "https://news.google.com/search?q=Materials%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "asset": "US Large Cap",
-      "change_pct": 1.6,
-      "level": "Watchlist",
-      "confidence": "Likely",
-      "drivers": "Up 1.60% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.34). US Large Cap moved +1.60% over the 60-day baseline; the nearest cross-asset checks are US Large Cap +1.60%, US Dollar Index +0.33% and US 10Y Treasury Yield -1.22%. Related official-source items: The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance; High Inflation Puts Fed\u2019s Credibility On the Line - Bloomberg.com; The Fed's Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It's Bad News for Wall Street - 24/7 Wall St.",
-      "sectors": "US equities; growth and risk appetite",
-      "evidence": [
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ?oc=5",
-          "published": "2026-11-28T02:37:00+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "High Inflation Puts Fed\u2019s Credibility On the Line - Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd2h6dk0xd0JHNWIwS3FxcXRDV1VNc3VTRUdFT0NtaFFiUFNwVkt0bzZONVFyMUxaRmtwSEpzZzU3NEhqQXI5dG5pM2lDdGFlSXhqUHg1b1J1bDVLMGNBekg2U2ludnNGOUpPRzRTanBMdHF2UkNmWXdPRDlxVG9nbV9qUERpZlNOR29oNlZ6Zm8yQy1nMTVqUmNtV0s0N1dJSTlHZkx3?oc=5",
-          "published": "2026-11-27T11:00:10+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Fed's Preferred Inflation Gauge Just Hit a Level Not Seen Since 2023, and It's Bad News for Wall Street - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0lvX2ZOZnAzRjRPeGV2QTlSMFpUaFpReF80Y0pESHMxM01hWjM3WG56dDMwQXNpb0dfeXVMeWJfVGc5QmIyVkE5X3hfV2diRjZNa1NNMVJ0ZGR3RHdYVURHMk5MZElsM0xaNHlSMFBfQWlwY2JfemMwNmFWR01vbXJ2TmU2d2h2VmNGSmNWNmtjM0txYUt6aDNjb0VXaURlX1V2SzNSSzJ5Mi1Fbk5CVVFHS0hCUkdpNjVONzJKazdhQXpsTVhFUTFVT3NaM3VaOFItcktaQzloSWk3c2NaNzVB?oc=5",
-          "published": "2026-11-27T09:24:00+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "Industrials",
-      "change_pct": 1.6,
-      "level": "Watchlist",
-      "confidence": "Hypothesis",
-      "drivers": "Up 1.60% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.29). Industrials moved +1.60%, +0.00 percentage points versus the S&P 500 proxy, while US 10Y Treasury Yield -1.22% and VIX -11.16% set the broader risk backdrop. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Cyclicals, capital goods and transport",
-      "evidence": [
-        {
-          "source": "News search",
-          "title": "Search latest news about Industrials",
-          "link": "https://news.google.com/search?q=Industrials%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
-          "published": ""
+          "source": "Google News \u2014 China and Commodities",
+          "feed_url": "https://news.google.com/rss/search?q=China+copper+commodities+manufacturing+markets&hl=en-US&gl=US&ceid=US:en",
+          "title": "Copper rallies as Beijing moves to restore investor confidence - Proactive Investors Australia",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRE1oNEh3Zk00Rk9KNnMxb0VFUFJJQXM1YWF2OEtxbk5HaDBwTW9HMjllY09heHgxNXl6WTZvb2djTnp1eDQ2MzNWQ2FxMGlDalZITFZWQWxZMElsNllaS1IzbkN4cUJlQl9tNnlBcmdfWHowMElfUVJ2X0Rqek43Nm9rSmw1Z2NyS2doYVE1QTVNSFJNX05TNlR0cUt5STgyVEhLdGU5MXVpS1NQSkVnRg?oc=5",
+          "published": "2026-11-29T23:35:52+00:00"
         }
       ]
     },
     {
       "asset": "US 10Y Treasury Yield",
-      "change_pct": -1.22,
+      "change_pct": 1.86,
       "level": "Watchlist",
       "confidence": "Hypothesis",
-      "drivers": "Down 1.22% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.17). US 10Y Treasury Yield moved -1.22% while US Tech +2.31%, US Dollar Index +0.33% and VIX -11.16%; this links the rate move to duration-sensitive equities, the dollar and hedging demand. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
+      "drivers": "Up 1.86% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.61). US 10Y Treasury Yield moved +1.86% while US Tech +1.45%, US Dollar Index -0.19% and VIX -3.19%; this links the rate move to duration-sensitive equities, the dollar and hedging demand. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
       "sectors": "Long-term rates, duration assets, mortgages and banks",
       "evidence": [
         {
@@ -2824,70 +2580,55 @@
       ]
     },
     {
-      "asset": "US Industrials",
-      "change_pct": 1.18,
-      "level": "Watchlist",
-      "confidence": "Likely",
-      "drivers": "Up 1.18% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.16). US Industrials moved +1.18% over the 60-day baseline; the nearest cross-asset checks are US Large Cap +1.60%, US Dollar Index +0.33% and US 10Y Treasury Yield -1.22%. Related official-source items: The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance; Markets Bet on Fed, ECB and BOE Rate Hikes Over the Next 12 Months as High Rates Could Last Until 2031 - KuCoin; Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle - Dividend.com",
-      "sectors": "Industrials, financials and cyclical demand",
-      "evidence": [
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "The Federal Reserve sends a troubling signal to S&P 500 investors - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMHBkTlFOR3NvTndZZ2JBMmFua2ttcURWb2d6c2FuRElvMm9xMWtQcm5fSS1YcWg2VEhHbGlpbUFpSVpEM2F3NXBZS21KVEk4UXJOZHk3eVFfNzFpblA3dlFab2NTcDBDaGRRSm5TeTZjSWxSTEI0Z2doVFdmVTRZNS04NWF2WU9jWXk5dTREU2FmaEU5aGtpUE9VZHBwUQ?oc=5",
-          "published": "2026-11-28T02:37:00+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "Markets Bet on Fed, ECB and BOE Rate Hikes Over the Next 12 Months as High Rates Could Last Until 2031 - KuCoin",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JRW9xWjV0c25Kdm5LTGVJNzVFX1pMbHVlQkdNaXlFbnVzLVVXTlhLeGxrNWJXbmNpVWFXMExyM0JWVUxPYWNodG1qazE4M3JlMEFseE1zbjdTR2NCR04wbmZTaEtJRU50NEJaX29Ldk8?oc=5",
-          "published": "2026-11-28T00:14:37+00:00"
-        },
-        {
-          "source": "Google News \u2014 Rates and Macro",
-          "feed_url": "https://news.google.com/rss/search?q=Federal+Reserve+rates+yields+inflation+markets&hl=en-US&gl=US&ceid=US:en",
-          "title": "Slow and Steady Could Win the Fed\u2019s Next Hiking Cycle - Dividend.com",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0t1Vl9qTmp4cW5NQUVLUDhpd1hjd0JKNGk1SzFNR09oQm83V1VaVlBuRmNKMTFHbGl4YURlT2p0YjZDam91Ui1qc2pOOUpSSE9jU3VfVXFtM2xFUXJ2bmFLZ2ZFZ214cVMtUnp0SXVBX0J0WkVxbE9LQVdqWktYaGJMYXE0WE8wSXhGaGVUY2RJbXViUUV0bA?oc=5",
-          "published": "2026-11-27T22:02:38+00:00"
-        }
-      ]
-    },
-    {
-      "asset": "Financials",
-      "change_pct": 1.15,
+      "asset": "US 2Y Treasury Yield",
+      "change_pct": 1.74,
       "level": "Watchlist",
       "confidence": "Hypothesis",
-      "drivers": "Up 1.15% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.03). Financials moved +1.15%, -0.45 percentage points versus the S&P 500 proxy, while US 10Y Treasury Yield -1.22% and VIX -11.16% set the broader risk backdrop. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "Banks, brokers and insurers",
+      "drivers": "Up 1.74% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.20). US 2Y Treasury Yield moved +1.74% while US Tech +1.45%, US Dollar Index -0.19% and VIX -3.19%; this links the rate move to duration-sensitive equities, the dollar and hedging demand. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
+      "sectors": "Fed expectations, front-end rates and financial conditions",
       "evidence": [
         {
           "source": "News search",
-          "title": "Search latest news about Financials",
-          "link": "https://news.google.com/search?q=Financials%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
+          "title": "Search latest news about US 2Y Treasury Yield",
+          "link": "https://news.google.com/search?q=US%202Y%20Treasury%20Yield%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
           "published": ""
         }
       ]
     },
     {
-      "asset": "CNY/USD",
-      "change_pct": 0.29,
-      "level": "Major",
+      "asset": "Consumer Staples",
+      "change_pct": -1.59,
+      "level": "Watchlist",
       "confidence": "Hypothesis",
-      "drivers": "Up 0.29% move, an unusually large move relative to the 60-day baseline (unusual-move score 3.03). the derived CNY/USD cross moved +0.29%; the move should be read through its components, including US Dollar Index +0.33%, AUD/USD +0.22% and Shanghai Composite +3.73%. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
-      "sectors": "China-US trade, PBOC policy and dollar direction",
+      "drivers": "Down 1.59% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.52). Consumer Staples moved -1.59%, -2.24 percentage points versus the S&P 500 proxy, while US 10Y Treasury Yield +1.86% and VIX -3.19% set the broader risk backdrop. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
+      "sectors": "Defensive consumption",
       "evidence": [
         {
           "source": "News search",
-          "title": "Search latest news about CNY/USD",
-          "link": "https://news.google.com/search?q=CNY/USD%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
+          "title": "Search latest news about Consumer Staples",
+          "link": "https://news.google.com/search?q=Consumer%20Staples%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "asset": "Real Estate",
+      "change_pct": -1.02,
+      "level": "Watchlist",
+      "confidence": "Hypothesis",
+      "drivers": "Down 1.02% move, an unusually large move relative to the 60-day baseline (unusual-move score 1.02). Real Estate moved -1.02%, -1.67 percentage points versus the S&P 500 proxy, while US 10Y Treasury Yield +1.86% and VIX -3.19% set the broader risk backdrop. No matching official-source item was found in the last 36 hours; this remains a hypothesis rather than a confirmed catalyst.",
+      "sectors": "Property and long-duration income assets",
+      "evidence": [
+        {
+          "source": "News search",
+          "title": "Search latest news about Real Estate",
+          "link": "https://news.google.com/search?q=Real%20Estate%20market%20news&hl=en-US&gl=US&ceid=US%3Aen",
           "published": ""
         }
       ]
     }
   ],
-  "news_checked": 17,
+  "news_checked": 38,
   "news_sources": [
     {
       "name": "Federal Reserve \u2014 All Press Releases",
@@ -2937,7 +2678,7 @@
     "assets_loaded": 31,
     "assets_expected": 31,
     "warnings": [],
-    "news_items_checked": 17,
+    "news_items_checked": 38,
     "news_feeds_ok": 7,
     "news_feeds_total": 7,
     "market_data_source": "Yahoo Finance chart endpoint",
